@@ -1,0 +1,81 @@
+ARTSOUL FINANCE BOT — SOFTWARE LICENSE AGREEMENT
+
+Copyright (c) 2026 ArtSoul Labs (https://artsoullabs.netlify.app/)
+All rights reserved.
+
+This License Agreement ("License") is a legal agreement between you
+("Licensee") and ArtSoul Labs ("Licensor") for the software product
+"ArtSoul Finance Bot", including its source code, assets and
+documentation (the "Software"). By purchasing, downloading, installing
+or using the Software, you agree to be bound by this License.
+
+1. GRANT OF LICENSE
+Upon full payment, Licensor grants Licensee a non-exclusive,
+non-transferable, perpetual license to:
+  a) use the Software for personal or internal business purposes;
+  b) install and run the Software on servers owned or controlled by
+     the Licensee, for the Licensee's own use;
+  c) modify the Software for the Licensee's own use.
+
+2. RESTRICTIONS
+Licensee may NOT:
+  a) resell, sublicense, rent, lease or otherwise distribute the
+     Software or any modified version of it, in source or binary form;
+  b) publish the Software or any substantial part of its source code
+     in any public repository, website, forum or file-sharing service;
+  c) offer the Software, modified or not, as a competing product,
+     template, boilerplate or service for third parties;
+  d) remove or alter copyright notices contained in the Software;
+  e) transfer this License to any third party without prior written
+     consent of the Licensor.
+
+3. OWNERSHIP
+The Software is licensed, not sold. Licensor retains all rights,
+title and interest in and to the Software, including all intellectual
+property rights. This License grants no ownership rights to Licensee.
+
+4. EXCLUSIVE LICENSE OPTION
+If Licensee has purchased the Exclusive License tier, the following
+additional terms apply and prevail over conflicting terms above:
+  a) Licensor withdraws the Software from further public sale as of
+     the date of purchase;
+  b) Licensee receives the right to commercially distribute the
+     Software under Licensee's own brand;
+  c) Licensor retains a perpetual right to continue using its own
+     existing installation of the Software for personal,
+     non-commercial purposes.
+
+5. UPDATES AND SUPPORT
+This License does not by itself entitle Licensee to updates,
+maintenance or support. Any support period included with the purchased
+tier is described in the purchase offer and provided on a best-effort
+basis. Contact: https://artsoullabs.netlify.app/
+
+6. THIRD-PARTY SERVICES
+The Software integrates with third-party services (including Telegram,
+hosting providers, database providers and AI APIs). Licensee is solely
+responsible for obtaining and maintaining the required accounts and
+API keys and for complying with the terms of those services.
+
+7. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE. THE SOFTWARE IS NOT FINANCIAL ADVICE;
+LICENSEE IS SOLELY RESPONSIBLE FOR ANY FINANCIAL DECISIONS MADE USING
+THE SOFTWARE.
+
+9. TERMINATION
+This License terminates automatically if Licensee breaches any of its
+terms. Upon termination, Licensee must cease all use of the Software
+and destroy all copies. Sections 3, 7 and 8 survive termination.
+
+10. GOVERNING LAW
+This License shall be governed by the laws of the Republic of Poland,
+without regard to its conflict-of-law provisions.
