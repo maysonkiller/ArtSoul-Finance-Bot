@@ -3,9 +3,9 @@
 > A self-hosted, all-in-one money & life manager that lives inside Telegram — built for individuals and couples who run a shared budget.
 
 **🛒 Get it here → [Gumroad](https://maysonkiller.gumroad.com/l/artsoul-finance-bot)** · **🌐 [ArtSoul Labs](https://artsoullabs.netlify.app/)**
+## Demo
 
-![Main menu](screenshots/menu.png)
-
+[![Watch the demo](screenshots/menu.png)](https://youtube.com/shorts/8_JzFmrPwDk)
 ## Why this bot
 
 Most finance trackers are apps you forget to open. This one lives where you already talk every day — your Telegram chat with your partner. Type `-20 bread` or just say it by voice, and it's logged. Both of you see the same budget, the same debts, the same plans.
